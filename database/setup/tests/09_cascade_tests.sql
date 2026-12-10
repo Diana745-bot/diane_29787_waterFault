@@ -1,0 +1,90 @@
+-- TEST 2: ON DELETE SET NULL
+-- Deleting a reporter should set REPORTER_ID to NULL.
+
+DECLARE
+    V_REPORTER_ID NUMBER;
+    V_REPORT_ID NUMBER;
+    V_WATER_POINT_ID NUMBER;
+    V_FAULT_TYPE_ID NUMBER;
+    V_RESULT NUMBER;
+BEGIN
+    SELECT NVL(MAX(REPORTER_ID), 0) + 1
+    INTO V_REPORTER_ID
+    FROM REPORTERS;
+
+    SELECT NVL(MAX(FAULT_REPORT_ID), 0) + 1
+    INTO V_REPORT_ID
+    FROM FAULT_REPORTS;
+
+    SELECT NVL(MAX(FAULT_TYPE_ID), 0) + 1
+    INTO V_FAULT_TYPE_ID
+    FROM FAULT_TYPES;
+
+    SELECT MIN(WATER_POINT_ID)
+    INTO V_WATER_POINT_ID
+    FROM WATER_POINTS;
+
+    -- Create a temporary fault type for this test.
+    INSERT INTO FAULT_TYPES (
+        FAULT_TYPE_ID, FAULT_TYPE_NAME, DESCRIPTION
+    )
+    VALUES (
+        V_FAULT_TYPE_ID, 'TEST_FAULT_TYPE',
+        'Temporary test fault type'
+    );
+
+    INSERT INTO REPORTERS (
+        REPORTER_ID, REPORTER_NAME, PHONE_NUMBER
+    )
+    VALUES (
+        V_REPORTER_ID, 'Test Reporter', '000000000'
+    );
+
+    INSERT INTO FAULT_REPORTS (
+        FAULT_REPORT_ID,
+        WATER_POINT_ID,
+        REPORTER_ID,
+        FAULT_TYPE_ID,
+        REPORT_DATE,
+        FAULT_DESCRIPTION,
+        PRIORITY_LEVEL,
+        REPORT_STATUS
+    )
+    VALUES (
+        V_REPORT_ID,
+        V_WATER_POINT_ID,
+        V_REPORTER_ID,
+        V_FAULT_TYPE_ID,
+        SYSDATE,
+        'Temporary SET NULL test',
+        'Medium',
+        'Open'
+    );
+
+    DELETE FROM REPORTERS
+    WHERE REPORTER_ID = V_REPORTER_ID;
+
+    SELECT REPORTER_ID
+    INTO V_RESULT
+    FROM FAULT_REPORTS
+    WHERE FAULT_REPORT_ID = V_REPORT_ID;
+
+    IF V_RESULT IS NULL THEN
+        DBMS_OUTPUT.PUT_LINE(
+            'PASS: SET NULL changed REPORTER_ID to NULL.'
+        );
+    ELSE
+        DBMS_OUTPUT.PUT_LINE(
+            'FAIL: REPORTER_ID was not set to NULL.'
+        );
+    END IF;
+
+    ROLLBACK;
+EXCEPTION
+    WHEN OTHERS THEN
+        DBMS_OUTPUT.PUT_LINE(
+            'SET NULL TEST ERROR: ' || SQLERRM
+        );
+        ROLLBACK;
+END;
+/

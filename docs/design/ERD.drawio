@@ -1,0 +1,667 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="pwfts" name="Public Water Fault Tracking System — Phase IV ERD">
+    <mxGraphModel dx="4971" dy="1163" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2900" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="band_geo" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#EEF5F2;strokeColor=#C9DDD5;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=13;fontColor=#2F5D50;fontFamily=Inter;" value="GEOGRAPHY" vertex="1">
+          <mxGeometry height="1240" width="640" x="-290" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="band_core" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#EEF3F9;strokeColor=#C8D6E8;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=13;fontColor=#1F4E79;fontFamily=Inter;" value="WATER POINTS &amp; FAULT REPORTING" vertex="1">
+          <mxGeometry height="1620" width="1310" x="420" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="band_maint" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#F4F0F7;strokeColor=#DCD0E4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=13;fontColor=#5B3A70;fontFamily=Inter;" value="MAINTENANCE &amp; REPAIR" vertex="1">
+          <mxGeometry height="1370" width="830" x="1990" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#2F5D50;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="DISTRICTS" vertex="1">
+          <mxGeometry height="110" width="280" x="60" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS__DISTRICT_ID_k" parent="DISTRICTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS__DISTRICT_ID" parent="DISTRICTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="DISTRICT_ID" vertex="1">
+          <mxGeometry height="24" width="236" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS__DISTRICT_NAME_k" parent="DISTRICTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS__DISTRICT_NAME" parent="DISTRICTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="DISTRICT_NAME &lt;span style=&#39;color:#176B5B;font-size:11px;font-weight:bold&#39;&gt;(UQ1)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="236" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS__COUNTRY_NAME_k" parent="DISTRICTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="DISTRICTS__COUNTRY_NAME" parent="DISTRICTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="COUNTRY_NAME &lt;span style=&#39;color:#176B5B;font-size:11px;font-weight:bold&#39;&gt;(UQ1)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="236" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#2F5D50;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="SECTORS" vertex="1">
+          <mxGeometry height="110" width="280" x="60" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS__SECTOR_ID_k" parent="SECTORS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS__SECTOR_ID" parent="SECTORS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="SECTOR_ID" vertex="1">
+          <mxGeometry height="24" width="236" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS__DISTRICT_ID_k" parent="SECTORS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS__DISTRICT_ID" parent="SECTORS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="DISTRICT_ID &lt;span style=&#39;color:#176B5B;font-size:11px;font-weight:bold&#39;&gt;(UQ1)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="236" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS__SECTOR_NAME_k" parent="SECTORS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="SECTORS__SECTOR_NAME" parent="SECTORS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="SECTOR_NAME &lt;span style=&#39;color:#176B5B;font-size:11px;font-weight:bold&#39;&gt;(UQ1)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="236" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="WATER_POINTS" vertex="1">
+          <mxGeometry height="980" width="400" x="460" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__WATER_POINT_ID_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__WATER_POINT_ID" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="WATER_POINT_ID" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SECTOR_ID_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SECTOR_ID" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="SECTOR_ID" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__INSTANCE_ID_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__INSTANCE_ID" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="INSTANCE_ID" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__CELL_NAME_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__CELL_NAME" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="CELL_NAME" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__VILLAGE_NAME_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__VILLAGE_NAME" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="VILLAGE_NAME" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__GEO_LEVEL_6_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__GEO_LEVEL_6" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="GEO_LEVEL_6" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__GEO_LEVEL_7_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__GEO_LEVEL_7" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="GEO_LEVEL_7" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__RECORD_DATE_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__RECORD_DATE" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="RECORD_DATE" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__LATITUDE_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__LATITUDE" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="LATITUDE &lt;span style=&#39;color:#9A5A00;font-size:11px;font-weight:bold&#39;&gt;(CK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__LONGITUDE_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__LONGITUDE" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="LONGITUDE &lt;span style=&#39;color:#9A5A00;font-size:11px;font-weight:bold&#39;&gt;(CK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__ELEVATION_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__ELEVATION" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ELEVATION" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__NUMBER_OF_USERS_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__NUMBER_OF_USERS" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="NUMBER_OF_USERS &lt;span style=&#39;color:#9A5A00;font-size:11px;font-weight:bold&#39;&gt;(CK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SERVICE_LEVEL_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SERVICE_LEVEL" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="SERVICE_LEVEL" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SERVICE_LEVEL_SCORE_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SERVICE_LEVEL_SCORE" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="SERVICE_LEVEL_SCORE" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SOURCE_PROTECTED_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SOURCE_PROTECTED" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="SOURCE_PROTECTED" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__IMPROVED_WATER_POINT_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__IMPROVED_WATER_POINT" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="IMPROVED_WATER_POINT" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__TECHNOLOGY_IMPROVED_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__TECHNOLOGY_IMPROVED" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="TECHNOLOGY_IMPROVED" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__TECHNOLOGY_UNIMPROVED_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__TECHNOLOGY_UNIMPROVED" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="TECHNOLOGY_UNIMPROVED" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__IS_FUNCTIONAL_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__IS_FUNCTIONAL" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="IS_FUNCTIONAL" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__USERS_MEET_STANDARDS_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__USERS_MEET_STANDARDS" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="USERS_MEET_STANDARDS" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__IS_OUT_OF_SERVICE_OR_BROKEN_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__IS_OUT_OF_SERVICE_OR_BROKEN" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="IS_OUT_OF_SERVICE_OR_BROKEN" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__BREAKAGE_FREQUENCY_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__BREAKAGE_FREQUENCY_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="BREAKAGE_FREQUENCY_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__BREAKAGE_DURATION_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__BREAKAGE_DURATION_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="BREAKAGE_DURATION_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OUT_OF_SERVICE_WITHIN_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OUT_OF_SERVICE_WITHIN_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="OUT_OF_SERVICE_WITHIN_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__WATER_AVAILABLE_ON_VISIT_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__WATER_AVAILABLE_ON_VISIT" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="WATER_AVAILABLE_ON_VISIT" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SECONDS_TO_FILL_20L_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__SECONDS_TO_FILL_20L" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="SECONDS_TO_FILL_20L" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__HANDPUMP_FLOW_RATE_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="662" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__HANDPUMP_FLOW_RATE" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="HANDPUMP_FLOW_RATE" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="662" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__LITERS_PER_PERSON_PER_DAY_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="686" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__LITERS_PER_PERSON_PER_DAY" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="LITERS_PER_PERSON_PER_DAY" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="686" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__QUANTITY_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__QUANTITY_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="QUANTITY_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__PIPED_OR_HANDPUMP_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__PIPED_OR_HANDPUMP" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="PIPED_OR_HANDPUMP" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__ECOLI_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__ECOLI_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ECOLI_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__RESIDUAL_CHLORINE_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__RESIDUAL_CHLORINE_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="RESIDUAL_CHLORINE_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__BACTERIA_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="806" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__BACTERIA_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="BACTERIA_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="806" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OTHER_CONTAMINANT_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OTHER_CONTAMINANT" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="OTHER_CONTAMINANT" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OTHER_CONTAMINANT_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="854" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OTHER_CONTAMINANT_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="OTHER_CONTAMINANT_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="854" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__WATER_QUALITY_MEETS_STANDARD_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__WATER_QUALITY_MEETS_STANDARD" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="WATER_QUALITY_MEETS_STANDARD" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OVERALL_CONDITION_k" parent="WATER_POINTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="902" as="geometry" />
+        </mxCell>
+        <mxCell id="WATER_POINTS__OVERALL_CONDITION" parent="WATER_POINTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="OVERALL_CONDITION" vertex="1">
+          <mxGeometry height="24" width="356" x="44" y="902" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="REPORTERS" vertex="1">
+          <mxGeometry height="110" width="270" x="980" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS__REPORTER_ID_k" parent="REPORTERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS__REPORTER_ID" parent="REPORTERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="REPORTER_ID" vertex="1">
+          <mxGeometry height="24" width="226" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS__REPORTER_NAME_k" parent="REPORTERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS__REPORTER_NAME" parent="REPORTERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="REPORTER_NAME" vertex="1">
+          <mxGeometry height="24" width="226" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS__PHONE_NUMBER_k" parent="REPORTERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="REPORTERS__PHONE_NUMBER" parent="REPORTERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="PHONE_NUMBER" vertex="1">
+          <mxGeometry height="24" width="226" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="FAULT_TYPES" vertex="1">
+          <mxGeometry height="110" width="380" x="1290" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES__FAULT_TYPE_ID_k" parent="FAULT_TYPES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES__FAULT_TYPE_ID" parent="FAULT_TYPES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="FAULT_TYPE_ID" vertex="1">
+          <mxGeometry height="24" width="226" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES__FAULT_TYPE_NAME_k" parent="FAULT_TYPES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES__FAULT_TYPE_NAME" parent="FAULT_TYPES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="FAULT_TYPE_NAME &lt;span style=&#39;color:#176B5B;font-size:11px;font-weight:bold&#39;&gt;(UQ)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="226" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES__DESCRIPTION_k" parent="FAULT_TYPES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_TYPES__DESCRIPTION" parent="FAULT_TYPES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="DESCRIPTION" vertex="1">
+          <mxGeometry height="24" width="226" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="FAULT_REPORTS" vertex="1">
+          <mxGeometry height="230" width="410" x="1045" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__FAULT_REPORT_ID_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__FAULT_REPORT_ID" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="FAULT_REPORT_ID" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__WATER_POINT_ID_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__WATER_POINT_ID" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="WATER_POINT_ID" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__REPORTER_ID_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__REPORTER_ID" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="REPORTER_ID &lt;i style=&#39;color:#6B7682;font-size:11px&#39;&gt;(optional)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__FAULT_TYPE_ID_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__FAULT_TYPE_ID" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="FAULT_TYPE_ID" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__REPORT_DATE_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__REPORT_DATE" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="REPORT_DATE" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__FAULT_DESCRIPTION_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__FAULT_DESCRIPTION" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="FAULT_DESCRIPTION" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__PRIORITY_LEVEL_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__PRIORITY_LEVEL" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="PRIORITY_LEVEL &lt;span style=&#39;color:#9A5A00;font-size:11px;font-weight:bold&#39;&gt;(CK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__REPORT_STATUS_k" parent="FAULT_REPORTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="FAULT_REPORTS__REPORT_STATUS" parent="FAULT_REPORTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="REPORT_STATUS &lt;span style=&#39;color:#9A5A00;font-size:11px;font-weight:bold&#39;&gt;(CK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#1F4E79;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="INSPECTIONS" vertex="1">
+          <mxGeometry height="290" width="410" x="1070" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__INSPECTION_ID_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__INSPECTION_ID" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="INSPECTION_ID" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__WATER_POINT_ID_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__WATER_POINT_ID" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="WATER_POINT_ID" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__FAULT_REPORT_ID_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__FAULT_REPORT_ID" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="FAULT_REPORT_ID &lt;i style=&#39;color:#6B7682;font-size:11px&#39;&gt;(optional)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__INSPECTION_DATE_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__INSPECTION_DATE" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="INSPECTION_DATE" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__INSPECTOR_NAME_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__INSPECTOR_NAME" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="INSPECTOR_NAME" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__FINDINGS_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__FINDINGS" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="FINDINGS" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__RECOMMENDATIONS_k" parent="INSPECTIONS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="INSPECTIONS__RECOMMENDATIONS" parent="INSPECTIONS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="RECOMMENDATIONS" vertex="1">
+          <mxGeometry height="24" width="276" x="44" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#5B3A70;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="REPAIR_ASSIGNMENTS" vertex="1">
+          <mxGeometry height="182" width="310" x="2010" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__ASSIGNMENT_ID_k" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__ASSIGNMENT_ID" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ASSIGNMENT_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__FAULT_REPORT_ID_k" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__FAULT_REPORT_ID" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="FAULT_REPORT_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__TEAM_ID_k" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__TEAM_ID" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="TEAM_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__ASSIGNMENT_DATE_k" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__ASSIGNMENT_DATE" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="ASSIGNMENT_DATE" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__EXPECTED_COMPLETION_DATE_k" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__EXPECTED_COMPLETION_DATE" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="EXPECTED_COMPLETION_DATE" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__ASSIGNMENT_STATUS_k" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ASSIGNMENTS__ASSIGNMENT_STATUS" parent="REPAIR_ASSIGNMENTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="ASSIGNMENT_STATUS" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#5B3A70;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="MAINTENANCE_TEAMS" vertex="1">
+          <mxGeometry height="134" width="310" x="2010" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__TEAM_ID_k" parent="MAINTENANCE_TEAMS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__TEAM_ID" parent="MAINTENANCE_TEAMS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="TEAM_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__TEAM_NAME_k" parent="MAINTENANCE_TEAMS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__TEAM_NAME" parent="MAINTENANCE_TEAMS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="TEAM_NAME &lt;span style=&#39;color:#176B5B;font-size:11px;font-weight:bold&#39;&gt;(UQ)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__CONTACT_NUMBER_k" parent="MAINTENANCE_TEAMS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__CONTACT_NUMBER" parent="MAINTENANCE_TEAMS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="CONTACT_NUMBER" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__TEAM_DESCRIPTION_k" parent="MAINTENANCE_TEAMS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_TEAMS__TEAM_DESCRIPTION" parent="MAINTENANCE_TEAMS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="TEAM_DESCRIPTION" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#5B3A70;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="REPAIR_ACTIVITIES" vertex="1">
+          <mxGeometry height="182" width="310" x="2470" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_ID_k" parent="REPAIR_ACTIVITIES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_ID" parent="REPAIR_ACTIVITIES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ACTIVITY_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ASSIGNMENT_ID_k" parent="REPAIR_ACTIVITIES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ASSIGNMENT_ID" parent="REPAIR_ACTIVITIES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="ASSIGNMENT_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_DATE_k" parent="REPAIR_ACTIVITIES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_DATE" parent="REPAIR_ACTIVITIES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ACTIVITY_DATE" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_DESCRIPTION_k" parent="REPAIR_ACTIVITIES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_DESCRIPTION" parent="REPAIR_ACTIVITIES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="ACTIVITY_DESCRIPTION" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_STATUS_k" parent="REPAIR_ACTIVITIES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__ACTIVITY_STATUS" parent="REPAIR_ACTIVITIES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ACTIVITY_STATUS" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__REMARKS_k" parent="REPAIR_ACTIVITIES" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="REPAIR_ACTIVITIES__REMARKS" parent="REPAIR_ACTIVITIES" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="REMARKS" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#5B3A70;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="MAINTENANCE_COSTS" vertex="1">
+          <mxGeometry height="182" width="310" x="2480" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__COST_ID_k" parent="MAINTENANCE_COSTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__COST_ID" parent="MAINTENANCE_COSTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="COST_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__ASSIGNMENT_ID_k" parent="MAINTENANCE_COSTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__ASSIGNMENT_ID" parent="MAINTENANCE_COSTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="ASSIGNMENT_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__COST_DATE_k" parent="MAINTENANCE_COSTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__COST_DATE" parent="MAINTENANCE_COSTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="COST_DATE" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__COST_DESCRIPTION_k" parent="MAINTENANCE_COSTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__COST_DESCRIPTION" parent="MAINTENANCE_COSTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="COST_DESCRIPTION" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__AMOUNT_k" parent="MAINTENANCE_COSTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__AMOUNT" parent="MAINTENANCE_COSTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="AMOUNT &lt;span style=&#39;color:#9A5A00;font-size:11px;font-weight:bold&#39;&gt;(CK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__RECORDED_BY_k" parent="MAINTENANCE_COSTS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="MAINTENANCE_COSTS__RECORDED_BY" parent="MAINTENANCE_COSTS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="RECORDED_BY" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS" parent="1" style="swimlane;html=1;fontStyle=1;startSize=38;fillColor=#5B3A70;fontColor=#FFFFFF;strokeColor=#2B3742;strokeWidth=1.6;swimlaneFillColor=#FFFFFF;rounded=1;arcSize=3;collapsible=0;fontSize=15;fontFamily=Inter;childLayout=;" value="TEAM_MEMBERS" vertex="1">
+          <mxGeometry height="158" width="310" x="2490" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__TEAM_MEMBER_ID_k" parent="TEAM_MEMBERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#7A5A08;" value="PK" vertex="1">
+          <mxGeometry height="24" width="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__TEAM_MEMBER_ID" parent="TEAM_MEMBERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fontStyle=5;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="TEAM_MEMBER_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__TEAM_ID_k" parent="TEAM_MEMBERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="FK" vertex="1">
+          <mxGeometry height="24" width="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__TEAM_ID" parent="TEAM_MEMBERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="TEAM_ID" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__MEMBER_NAME_k" parent="TEAM_MEMBERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__MEMBER_NAME" parent="TEAM_MEMBERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="MEMBER_NAME" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__PHONE_NUMBER_k" parent="TEAM_MEMBERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__PHONE_NUMBER" parent="TEAM_MEMBERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=#F6F8FA;strokeColor=none;fontColor=#1E2A36;" value="PHONE_NUMBER" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__ROLE_k" parent="TEAM_MEMBERS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=11;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1D4E89;" value="" vertex="1">
+          <mxGeometry height="24" width="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="TEAM_MEMBERS__ROLE" parent="TEAM_MEMBERS" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontFamily=Inter;fillColor=none;strokeColor=none;fontColor=#1E2A36;" value="ROLE" vertex="1">
+          <mxGeometry height="24" width="266" x="44" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" edge="1" parent="1" source="DISTRICTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="SECTORS" value="contains&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel2" edge="1" parent="1" source="SECTORS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5994;entryDx=0;entryDy=0;" target="WATER_POINTS" value="contains&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel3" edge="1" parent="1" source="WATER_POINTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.3780;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4348;entryDx=0;entryDy=0;" target="FAULT_REPORTS" value="receives&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel4" edge="1" parent="1" source="REPORTERS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=0.6481;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.2969;entryY=0.0000;entryDx=0;entryDy=0;" target="FAULT_REPORTS" value="submits&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: ON DELETE SET NULL&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel5" edge="1" parent="1" source="FAULT_TYPES" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=0.1481;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.8438;entryY=0.0000;entryDx=0;entryDy=0;" target="FAULT_REPORTS" value="classifies&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel6" edge="1" parent="1" source="WATER_POINTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.7667;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4854;entryDx=0;entryDy=0;" target="INSPECTIONS" value="undergoes&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel7" edge="1" parent="1" source="FAULT_REPORTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="INSPECTIONS" value="may prompt&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: ON DELETE SET NULL&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel8" edge="1" parent="1" source="MAINTENANCE_TEAMS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.5970;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2532;entryDx=0;entryDy=0;" target="TEAM_MEMBERS" value="includes&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: ON DELETE CASCADE&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel9" edge="1" parent="1" source="FAULT_REPORTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.3478;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3297;entryDx=0;entryDy=0;" target="REPAIR_ASSIGNMENTS" value="assigned via&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel10" edge="1" parent="1" source="MAINTENANCE_TEAMS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="REPAIR_ASSIGNMENTS" value="handles&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel11" edge="1" parent="1" source="REPAIR_ASSIGNMENTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.1648;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.8242;entryDx=0;entryDy=0;" target="REPAIR_ACTIVITIES" value="records&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel12" edge="1" parent="1" source="REPAIR_ASSIGNMENTS" style="edgeStyle=none;html=1;rounded=0;strokeWidth=2;strokeColor=#3A4654;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=14;endSize=14;fontStyle=2;fontSize=12;fontColor=#3D4955;labelBackgroundColor=#FFFFFF;fontFamily=Inter;exitX=1.0000;exitY=0.8242;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.1648;entryDx=0;entryDy=0;" target="MAINTENANCE_COSTS" value="incurs&lt;br&gt;&lt;span style=&#39;font-size:10px;font-weight:normal;color:#596675&#39;&gt;DELETE RULE: NO ACTION&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fillColor=#FFFFFF;strokeColor=#9AA6B2;fontSize=12.5;fontFamily=Inter;fontColor=#1E2A36;" value="&lt;b&gt;LEGEND&lt;/b&gt;&lt;br&gt;&#xa;&lt;b&gt;PK&lt;/b&gt; = Primary key &amp;nbsp; &lt;b&gt;FK&lt;/b&gt; = Foreign key&lt;br&gt;&#xa;&lt;b&gt;UQ&lt;/b&gt; = UNIQUE constraint; matching numbered tags (e.g., UQ1) identify columns in the same composite UNIQUE constraint&lt;br&gt;&#xa;&lt;b&gt;CK&lt;/b&gt; = CHECK constraint (allowed values/ranges are enforced in the database)&lt;br&gt;&#xa;&lt;b&gt;||&lt;/b&gt; = exactly one (mandatory) &amp;nbsp; &lt;b&gt;|o&lt;/b&gt; = zero or one (optional)&lt;br&gt;&#xa;&lt;b&gt;|&amp;lt;&lt;/b&gt; = one or many &amp;nbsp; &lt;b&gt;o&amp;lt;&lt;/b&gt; = zero or many&lt;br&gt;&#xa;&lt;b&gt;Optional FK&lt;/b&gt; = nullable foreign key&lt;br&gt;&#xa;&lt;b&gt;DELETE RULE&lt;/b&gt; = referential action when the parent row is deleted&lt;br&gt;&#xa;&lt;b&gt;NO ACTION&lt;/b&gt; = prevent deletion while dependent rows exist&lt;br&gt;&#xa;&lt;b&gt;ON DELETE SET NULL&lt;/b&gt; = set nullable child FK to NULL&lt;br&gt;&#xa;&lt;b&gt;ON DELETE CASCADE&lt;/b&gt; = delete dependent child rows" vertex="1">
+          <mxGeometry height="420" width="900" x="-520" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="erd_phase_iv_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=24;fontFamily=Inter;fontColor=#172B3A;" value="&lt;b&gt;PUBLIC WATER FAULT TRACKING SYSTEM — PHASE IV ERD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42" width="1500" x="60" y="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

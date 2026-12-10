@@ -1,9 +1,13 @@
 
+-- =========================================================
 -- Student: UMUTONIWASE Diane
 -- Student ID: 29787
 -- Group: I
 -- Project: Public Water Fault Tracking System
--- Procedure: PR_REGISTER_FAULT_REPORT
+-- Phase V: PL/SQL Development
+-- File: 01_pr_register_fault_report.sql
+-- Description: Registers a new water fault report.
+-- =========================================================
 
 CREATE OR REPLACE PROCEDURE PR_REGISTER_FAULT_REPORT (
     p_water_point_id IN FAULT_REPORTS.WATER_POINT_ID%TYPE,

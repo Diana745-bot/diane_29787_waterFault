@@ -90,3 +90,88 @@ FROM (
     GROUP BY WATER_POINT_ID
     HAVING COUNT(*) > 1
 );
+
+-- TEST 11: Reject invalid district ID (NULL primary key)
+BEGIN
+    INSERT INTO DISTRICTS (
+        DISTRICT_ID,
+        DISTRICT_NAME,
+        COUNTRY_NAME
+    )
+    VALUES (
+        NULL,
+        'Test District',
+        'Rwanda'
+    );
+
+    DBMS_OUTPUT.PUT_LINE('ERROR: NULL primary key was accepted.');
+    ROLLBACK;
+EXCEPTION
+    WHEN OTHERS THEN
+        IF SQLCODE = -1400 THEN
+            DBMS_OUTPUT.PUT_LINE('PASS: NULL primary key rejected.');
+        ELSE
+            DBMS_OUTPUT.PUT_LINE('Unexpected error: ' || SQLERRM);
+            RAISE;
+        END IF;
+END;
+/
+
+-- TEST 12: Reject invalid sector district reference
+BEGIN
+    INSERT INTO SECTORS (
+        SECTOR_ID,
+        DISTRICT_ID,
+        SECTOR_NAME
+    )
+    VALUES (
+        999999,
+        999999,
+        'Invalid Test Sector'
+    );
+
+    DBMS_OUTPUT.PUT_LINE('ERROR: Invalid foreign key was accepted.');
+    ROLLBACK;
+EXCEPTION
+    WHEN OTHERS THEN
+        IF SQLCODE = -2291 THEN
+            DBMS_OUTPUT.PUT_LINE('PASS: Invalid foreign key rejected.');
+        ELSE
+            DBMS_OUTPUT.PUT_LINE('Unexpected error: ' || SQLERRM);
+            RAISE;
+        END IF;
+END;
+/
+
+-- TEST 13: Reject invalid functional indicator
+DECLARE
+    V_SECTOR_ID NUMBER;
+BEGIN
+    SELECT MIN(SECTOR_ID)
+    INTO V_SECTOR_ID
+    FROM SECTORS;
+
+    INSERT INTO WATER_POINTS (
+        WATER_POINT_ID,
+        SECTOR_ID,
+        IS_FUNCTIONAL
+    )
+    VALUES (
+        999999,
+        V_SECTOR_ID,
+        5
+    );
+
+    DBMS_OUTPUT.PUT_LINE('ERROR: Invalid indicator was accepted.');
+    ROLLBACK;
+EXCEPTION
+    WHEN OTHERS THEN
+        IF SQLCODE = -2290 THEN
+            DBMS_OUTPUT.PUT_LINE('PASS: Invalid indicator rejected.');
+        ELSE
+            DBMS_OUTPUT.PUT_LINE('Unexpected error: ' || SQLERRM);
+            RAISE;
+        END IF;
+END;
+/
+

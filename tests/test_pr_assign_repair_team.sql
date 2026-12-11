@@ -4,41 +4,71 @@
 -- Student ID: 29787
 -- Group: I
 -- Project: Public Water Fault Tracking System
--- Phase V: Procedure Testing
--- Test: PR_ASSIGN_REPAIR_TEAM
--- Description: Tests assigning a maintenance team.
+-- Phase V: PL/SQL Development
+-- File: 01_pr_register_fault_report.sql
+-- Description: Registers a new water fault report.
 -- =========================================================
 
-SET SERVEROUTPUT ON;
-
-DECLARE
-    v_assignment_id REPAIR_ASSIGNMENTS.ASSIGNMENT_ID%TYPE;
-    v_status REPAIR_ASSIGNMENTS.ASSIGNMENT_STATUS%TYPE;
+CREATE OR REPLACE PROCEDURE PR_REGISTER_FAULT_REPORT (
+    p_water_point_id IN FAULT_REPORTS.WATER_POINT_ID%TYPE,
+    p_reporter_id IN FAULT_REPORTS.REPORTER_ID%TYPE,
+    p_fault_type_id IN FAULT_REPORTS.FAULT_TYPE_ID%TYPE,
+    p_description IN FAULT_REPORTS.FAULT_DESCRIPTION%TYPE,
+    p_priority IN FAULT_REPORTS.PRIORITY_LEVEL%TYPE,
+    p_report_id OUT FAULT_REPORTS.FAULT_REPORT_ID%TYPE
+)
+AS
+    e_invalid_description EXCEPTION;
 BEGIN
-    PR_ASSIGN_REPAIR_TEAM(
-        p_fault_report_id => 1,
-        p_team_id         => 1,
-        p_expected_date   => SYSDATE + 5,
-        p_assignment_id   => v_assignment_id
+    IF p_description IS NULL OR TRIM(p_description) IS NULL THEN
+        RAISE e_invalid_description;
+    END IF;
+
+    IF p_priority NOT IN ('Low', 'Medium', 'High', 'Critical') THEN
+        RAISE_APPLICATION_ERROR(-20001, 'Invalid priority level.');
+    END IF;
+
+    p_report_id := SEQ_FAULT_REPORTS.NEXTVAL;
+
+    INSERT INTO FAULT_REPORTS (
+        FAULT_REPORT_ID,
+        WATER_POINT_ID,
+        REPORTER_ID,
+        FAULT_TYPE_ID,
+        REPORT_DATE,
+        FAULT_DESCRIPTION,
+        PRIORITY_LEVEL,
+        REPORT_STATUS
+    )
+    VALUES (
+        p_report_id,
+        p_water_point_id,
+        p_reporter_id,
+        p_fault_type_id,
+        SYSDATE,
+        TRIM(p_description),
+        p_priority,
+        'Open'
     );
 
-    SELECT ASSIGNMENT_STATUS
-    INTO v_status
-    FROM REPAIR_ASSIGNMENTS
-    WHERE ASSIGNMENT_ID = v_assignment_id;
-
-    DBMS_OUTPUT.PUT_LINE('Test passed.');
-    DBMS_OUTPUT.PUT_LINE('Assignment ID: ' || v_assignment_id);
-    DBMS_OUTPUT.PUT_LINE('Assignment status: ' || v_status);
-
-    ROLLBACK;
-
-    DBMS_OUTPUT.PUT_LINE('Test assignment rolled back successfully.');
+    DBMS_OUTPUT.PUT_LINE(
+        'Fault report registered successfully. ID: ' || p_report_id
+    );
 
 EXCEPTION
+    WHEN e_invalid_description THEN
+        RAISE_APPLICATION_ERROR(-20002, 'Fault description cannot be empty.');
+
+    WHEN DUP_VAL_ON_INDEX THEN
+        RAISE_APPLICATION_ERROR(-20003, 'Duplicate fault report ID.');
+
+    WHEN NO_DATA_FOUND THEN
+        RAISE_APPLICATION_ERROR(-20004, 'A referenced record was not found.');
+
     WHEN OTHERS THEN
-        ROLLBACK;
-        DBMS_OUTPUT.PUT_LINE('Test failed: ' || SQLERRM);
-        RAISE;
-END;
+        RAISE_APPLICATION_ERROR(
+            -20005,
+            'Could not register fault report: ' || SQLERRM
+        );
+END PR_REGISTER_FAULT_REPORT;
 /

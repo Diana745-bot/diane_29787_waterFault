@@ -1,0 +1,54 @@
+
+-- =========================================================
+-- Student: UMUTONIWASE Diane
+-- Student ID: 29787
+-- Group: I
+-- Project: Public Water Fault Tracking System
+-- Phase VI: Restricted Day Validation
+-- File: 05_fn_is_restricted_day.sql
+-- Description: Checks weekdays and public holidays.
+-- =========================================================
+
+CREATE OR REPLACE FUNCTION FN_IS_RESTRICTED_DAY (
+    p_check_date IN DATE
+)
+RETURN NUMBER
+AS
+    v_day_offset NUMBER;
+    v_holiday_count NUMBER;
+BEGIN
+    IF p_check_date IS NULL THEN
+        RAISE_APPLICATION_ERROR(
+            -20200,
+            'Date cannot be NULL.'
+        );
+    END IF;
+
+    -- Calculate the day of the week independently
+    -- of the database session's language settings.
+    v_day_offset := TRUNC(p_check_date)
+                    - TRUNC(p_check_date, 'IW');
+
+    -- Check whether the date is a public holiday.
+    SELECT COUNT(*)
+    INTO v_holiday_count
+    FROM HOLIDAYS
+    WHERE HOLIDAY_DATE = TRUNC(p_check_date);
+
+    -- Monday to Friday are restricted.
+    -- All registered public holidays are restricted.
+    IF v_day_offset BETWEEN 0 AND 4
+       OR v_holiday_count > 0 THEN
+        RETURN 1;
+    ELSE
+        RETURN 0;
+    END IF;
+
+EXCEPTION
+    WHEN OTHERS THEN
+        RAISE_APPLICATION_ERROR(
+            -20201,
+            'Could not check restricted date: ' || SQLERRM
+        );
+END FN_IS_RESTRICTED_DAY;
+/

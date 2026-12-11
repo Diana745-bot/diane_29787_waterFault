@@ -1,15 +1,4 @@
 
--- =========================================================
--- Student: UMUTONIWASE Diane
--- Student ID: 29787
--- Group: I
--- Project: Public Water Fault Tracking System
--- Phase VI: Compound Trigger
--- File: 01_ctrg_fault_reports_restriction.sql
--- Description: Restricts fault report DML on weekdays
--- and public holidays, while auditing every attempt.
--- =========================================================
-
 CREATE OR REPLACE TRIGGER CTRG_FAULT_REPORTS_RESTRICTION
 FOR INSERT OR UPDATE OR DELETE ON FAULT_REPORTS
 COMPOUND TRIGGER
@@ -26,7 +15,9 @@ COMPOUND TRIGGER
             v_operation := 'DELETE';
         END IF;
 
-        IF FN_IS_RESTRICTED_DAY(TRUNC(SYSDATE)) = 1 THEN
+        IF FN_IS_RESTRICTED_DAY(
+            TRUNC(PKG_PHASE6_TEST_CLOCK.GET_EFFECTIVE_DATE())
+        ) = 1 THEN
 
             PR_LOG_AUDIT(
                 'FAULT_REPORTS',

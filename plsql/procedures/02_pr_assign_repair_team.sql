@@ -62,8 +62,7 @@ BEGIN
     );
 
     DBMS_OUTPUT.PUT_LINE(
-        'Repair team assigned successfully. Assignment ID: ' ||
-        p_assignment_id
+        'Repair team assigned successfully. Assignment ID: ' || p_assignment_id
     );
 
 EXCEPTION
@@ -80,25 +79,3 @@ EXCEPTION
         );
 END PR_ASSIGN_REPAIR_TEAM;
 /
-SET SERVEROUTPUT ON;
-
-DECLARE
-    v_assignment_id NUMBER;
-BEGIN
-    PR_ASSIGN_REPAIR_TEAM(
-        p_fault_report_id => 1,
-        p_team_id => 1,
-        p_expected_date => SYSDATE + 5,
-        p_assignment_id => v_assignment_id
-    );
-
-    DBMS_OUTPUT.PUT_LINE(
-        'Generated Assignment ID: ' || v_assignment_id
-    );
-
-    COMMIT;
-END;
-/
-SELECT *
-FROM REPAIR_ASSIGNMENTS
-WHERE FAULT_REPORT_ID = 1;

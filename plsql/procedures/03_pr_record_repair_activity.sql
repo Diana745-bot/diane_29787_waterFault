@@ -73,3 +73,26 @@ EXCEPTION
         );
 END PR_RECORD_REPAIR_ACTIVITY;
 /
+SET SERVEROUTPUT ON;
+
+DECLARE
+    v_activity_id NUMBER;
+    v_status VARCHAR2(30) := 'In Progress';
+BEGIN
+    PR_RECORD_REPAIR_ACTIVITY(
+        p_assignment_id => 1,
+        p_description => 'Inspect damaged water pipe',
+        p_activity_status => v_status,
+        p_remarks => 'Initial repair inspection',
+        p_activity_id => v_activity_id
+    );
+
+    DBMS_OUTPUT.PUT_LINE('Activity ID: ' || v_activity_id);
+    DBMS_OUTPUT.PUT_LINE('Returned status: ' || v_status);
+
+    COMMIT;
+END;
+/
+SELECT *
+FROM REPAIR_ACTIVITIES
+WHERE ASSIGNMENT_ID = 1;

@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="water-fault-pipeline" name="Water Fault Data Pipeline">
+    <mxGraphModel dx="1450" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#17365D;" value="PUBLIC WATER FAULT TRACKING SYSTEM — DATA PIPELINE" vertex="1">
+          <mxGeometry height="55" width="1300" x="150" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDEBF7;strokeColor=#5B9BD5;fontSize=16;spacing=12;" value="&lt;b&gt;1. DATA SOURCE&lt;/b&gt;&lt;br&gt;Water For People Rwanda 2021&lt;br&gt;Excel dataset&lt;br&gt;&lt;b&gt;2,062 records • 39 columns&lt;/b&gt;" vertex="1">
+          <mxGeometry height="145" width="300" x="80" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2F0D9;strokeColor=#70AD47;fontSize=15;spacing=12;" value="&lt;b&gt;2. DATA CLEANING &amp;amp; PREPARATION&lt;/b&gt;&lt;br&gt;Check missing values and duplicates&lt;br&gt;Validate IDs and coordinates&lt;br&gt;Remove 1 incomplete record&lt;br&gt;&lt;b&gt;2,061 clean records&lt;/b&gt;" vertex="1">
+          <mxGeometry height="165" width="340" x="460" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=15;spacing=12;" value="&lt;b&gt;3. STAGING TABLES&lt;/b&gt;&lt;br&gt;STG_WATER_POINTS&lt;br&gt;STG_WATER_POINTS_CLEAN&lt;br&gt;Prepare imported records before final loading" vertex="1">
+          <mxGeometry height="165" width="330" x="880" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C65911;fontSize=15;spacing=12;" value="&lt;b&gt;4. VALIDATION &amp;amp; NORMALIZATION&lt;/b&gt;&lt;br&gt;Check data quality and relationships&lt;br&gt;Organize data into related tables&lt;br&gt;Reduce repeated information&lt;br&gt;Use primary and foreign keys" vertex="1">
+          <mxGeometry height="165" width="340" x="1270" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4DFEC;strokeColor=#8064A2;fontSize=14;spacing=12;" value="&lt;b&gt;5. ORACLE DATABASE 21c&lt;/b&gt;&lt;br&gt;DISTRICTS • SECTORS • WATER_POINTS&lt;br&gt;FAULT_REPORTS • REPORTERS • FAULT_TYPES&lt;br&gt;INSPECTIONS • MAINTENANCE_TEAMS&lt;br&gt;REPAIR_ASSIGNMENTS • ACTIVITIES • COSTS" vertex="1">
+          <mxGeometry height="185" width="390" x="880" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4CCCC;strokeColor=#CC6666;fontSize=15;spacing=12;" value="&lt;b&gt;6. PL/SQL BUSINESS LOGIC&lt;/b&gt;&lt;br&gt;Procedures and functions&lt;br&gt;Packages and triggers&lt;br&gt;Validation, security and auditing&lt;br&gt;Transactions and repair operations" vertex="1">
+          <mxGeometry height="165" width="300" x="50" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#38761D;fontSize=15;spacing=12;" value="&lt;b&gt;7. ORACLE APEX WEB APPLICATION&lt;/b&gt;&lt;br&gt;Fault Reports • Water Points&lt;br&gt;Repair Assignments • Repair Progress&lt;br&gt;Register Fault&lt;br&gt;&lt;b&gt;Live Oracle database connection through ORDS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="430" x="460" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="h" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDEBF7;strokeColor=#5B9BD5;fontSize=15;spacing=12;" value="&lt;b&gt;8. USERS &amp;amp; MANAGEMENT&lt;/b&gt;&lt;br&gt;View reports and water points&lt;br&gt;Register and monitor faults&lt;br&gt;Track teams, repairs and costs&lt;br&gt;Support operational decisions" vertex="1">
+          <mxGeometry height="150" width="300" x="1080" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="ab" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bc" edge="1" parent="1" source="b" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cd" edge="1" parent="1" source="c" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="d" value="Prepared data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de" edge="1" parent="1" source="d" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="e">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ef" edge="1" parent="1" source="e" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="f">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fg" edge="1" parent="1" source="f" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="g" value="Application uses PL/SQL and database objects">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gh" edge="1" parent="1" source="g" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4472C4;" target="h">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
